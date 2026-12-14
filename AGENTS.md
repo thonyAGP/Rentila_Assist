@@ -1,7 +1,8 @@
 # AGENTS.md — Rentila_Assist
 
 <!-- agents-md:debut (partie générée : ne pas modifier à la main) -->
-> Généré le 2026-12-07 depuis le catalogue (agp-platform/platform, commit 5b37f1b) par `gouvernance/outils/agents-md` : corriger le catalogue et régénérer, ne pas retoucher à la main.
+
+> Généré le 2026-12-14 depuis le catalogue (agp-platform/platform, commit e5a1916) par `gouvernance/outils/agents-md` : corriger le catalogue et régénérer, ne pas retoucher à la main.
 
 Ce dépôt a un `CLAUDE.md` : ses règles de travail priment ; ce fichier ne fait que situer le projet dans le parc.
 
@@ -18,7 +19,7 @@ Hors rôle : n'expose rien ; ne stocke pas de pièces dans Git (dossiers ignoré
 - Arêtes sortantes : `ext:rentila` (ecriture).
 - Arêtes entrantes : aucune entrée au catalogue.
 - Données possédées : `dossier-locataire` ; copies de : `mail-piece-jointe`, `personne-tiers`, `bien-immobilier`.
-- Opportunités ouvertes : `OPP-navigateur-execution-approuvee`, `OPP-donnees-entites-multi-projets`, `OPP-documents-extraction-chemins-multiples` et 1 autre(s) : `cli.mjs opportunites rentila-assist`.
+- Opportunités ouvertes : 4, à classer par fonctionnalité : `cli.mjs opportunites rentila-assist <mots>`.
 
 ## Lancer, tester, construire (lu dans le dépôt)
 
@@ -29,9 +30,9 @@ Hors rôle : n'expose rien ; ne stocke pas de pièces dans Git (dossiers ignoré
 
 ## Collaborer dans le parc
 
-1. Avant de créer une capacité, une donnée ou un contrat : skill `ecosysteme` (usine-spec), `node "<skill>/scripts/cli.mjs" capacite <mots>` ; aussi `donnee`, `archives`, `opportunites rentila-assist`, `lecons`.
-2. Une capacité, donnée ou contrat créé ou retiré se déclare au catalogue (`gouvernance/LISEZ-MOI.md`, « Après une intervention »).
-3. Toute redondance remarquée s'inscrit à `gouvernance/registres/opportunites.yaml`.
+1. Avant de créer OU de modifier une fonctionnalité, une donnée ou un contrat : skill `ecosysteme` (usine-spec), `node "<skill>/scripts/cli.mjs" capacite <mots>` et `opportunites rentila-assist <mots>` (sans projet : `opportunites <mots>`) ; aussi `donnee`, `archives`, `lecons`.
+2. Opportunité reportée : relire sa condition ; si l'intervention la remplit, le signaler au propriétaire, sans ouvrir de chantier. Noter au cadrage : `Decision : OPP-… = exploitee | non_pertinente | condition_remplie_signalee | reportee`.
+3. Capacité, donnée ou contrat créé ou retiré : le déclarer au catalogue (`gouvernance/LISEZ-MOI.md`) ; redondance remarquée : `registres/opportunites.yaml`.
 
 ## Règles du propriétaire (partout)
 
@@ -40,6 +41,7 @@ Hors rôle : n'expose rien ; ne stocke pas de pièces dans Git (dossiers ignoré
 - Ne jamais lire un fichier d'environnement (`.env*`) ni afficher un secret.
 
 Référence : `gouvernance/PLAN-DIRECTEUR.md`, « Principes du propriétaire ».
+
 <!-- agents-md:fin -->
 
 ## Notes du projet
