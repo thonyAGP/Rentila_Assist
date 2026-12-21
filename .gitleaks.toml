@@ -1,0 +1,14 @@
+# gitleaks configuration — fleet template (gouvernance/gabarits/secret-scan/).
+# Default rules, nothing disabled. A false positive is allowlisted below as
+# narrowly as possible (a stopword, a regex of the fake value, or one path),
+# with a comment saying why it is not a secret. Never allowlist a real secret:
+# a real secret is revoked by the owner, not hidden here.
+[extend]
+useDefault = true
+
+# Uncomment and fill only when a false positive is confirmed:
+# [allowlist]
+# description = "Test fixtures and public values (not secrets)"
+# stopwords = ['''factice''']
+# regexes = ['''<exact fake value>''']
+# paths = ['''^tests/fixtures/example\.json$''']
